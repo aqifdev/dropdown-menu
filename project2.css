@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  border: 0;
+  background-color: #444;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+
+}
+
+.aqif{
+  background-color: gold;
+  margin: 20px;
+  border-radius: 8px;
+  padding: 6px  ;
+  letter-spacing: 2px;
+}
+
+.aqif:hover{
+  background-color: rgb(233, 200, 14);
+  transition: 0.2s ease-in;
+}
+.dropdown {
+  /* display: flex;
+    justify-content: center;
+    align-items: center; 
+ height: 100vh;  */
+  /* margin: 40px; */
+  width: 250px;
+  position: relative;
+  
+}
+
+.options {
+  display: none;
+  position: absolute;
+  width: 100%;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  padding:0;
+  background-color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: 2s ease;
+  
+}
+
+
+.options.show{
+    display: block;
+    margin-top: 8px;
+    transition: 2s ease-in;
+}
+
+.options li:hover{
+  background-color: rgb(147, 144, 144);
+  border-radius: 6px;
+
+}
+
+.options li{
+  padding: 6px;
+    transition: 0.3s ease
+}
+.select-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+  font-size: 20px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.arrow{
+  transition: 0.2s ease;
+}
+.arrow.rotate{
+  transform: rotate(180deg);
+
+}
